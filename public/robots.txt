@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ilovpdf.in/sitemap.xml
